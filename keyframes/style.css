@@ -1,0 +1,65 @@
+.passar-o-rato{
+    background: rgb(170, 235, 208);
+    color: rgb(255, 255, 255);
+    padding: 10px 16px;
+    transition: 0.7s ease-in-out
+}
+passar-o-rato:hover{
+    background: rgb(122, 218, 135);
+}
+.card{
+    width: 200px;
+    height: 100px;
+    background: rgb(69, 161, 189);
+}
+.card:hover{
+    width: 300px;
+
+}
+@keyframes piscar{
+    0%{opacity: 1;}
+    50%{opacity: 0;}
+    100%{opacity: 1%;}
+
+
+}
+.botao-animado{
+    animation: piscar 20ms infinite;
+}
+@keyframes colorido{
+  0%{background-color: rgb(221, 147, 243);}
+  50%{background-color: rgb(173, 140, 173);}
+  100%{background-color: rgb(173, 120, 199);}
+}
+.botao-colorido{
+    padding: 15px 30px;
+    border: none;
+    color: aliceblue;
+    animation: colorido 1s infinite;
+}
+@keyframes girar{
+  from {transform: rotate(0deg);}
+  to {transform: rotate(360deg);}
+}
+.botao-girar{
+     padding: 15px 30px;
+    border: none;
+    color: rgb(17, 71, 141);
+    animation: colorido 1s infinite;
+    animation: girar 0.5s infinite linear;
+    
+}
+.botao-girar:hover{
+    animation-play-state: paused;
+}
+/*
+@keyframes nome-da-animacao{
+    from {propriedade:valor inicial; }
+    to{propriedade:valr final;}
+
+}
+.elemento{
+    animation: nome-da-animacao duracao repeticao;
+}
+    
+*/
